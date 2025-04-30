@@ -19,9 +19,9 @@
 
   - 분산 락 적용 전: 40개의 요청 중 24건 예약 성공 ⇒ 상품 재고 초과
     <img width="800" alt="Image" src="https://github.com/user-attachments/assets/170b50fb-509e-4572-a83d-e04caae1a303" />
-    <img width="800" alt="Image" src="https://github.com/user-attachments/assets/c500f3a2-94b2-4131-9022-1053780c31dd" /><br>
+    <img width="800" alt="Image" src="https://github.com/user-attachments/assets/9603d7dc-40c0-4703-ac8f-026f047e65bc" /><br>
     
   - 분산 락 적용 후: 40개의 요청 중 5건 예약 성공
     - 락 적용으로 평균 응답 속도는 약간 증가했지만 데이터 정합성이 확실히 보장된다는 점에서 충분히 감수할 수 있는 수준이라고 판단함<br>
     <img width="800" alt="Image" src="https://github.com/user-attachments/assets/6848c0b5-013f-4e35-ac25-7acda237766c" />
-    <img width="800" alt="Image" src="https://github.com/user-attachments/assets/55af57ed-b233-4088-890b-6ccd0dbb4259" /><br>
+    <img width="800" alt="Image" src="https://github.com/user-attachments/assets/cd14f363-caab-4a93-82d9-9be56c01ab98" /><br>
