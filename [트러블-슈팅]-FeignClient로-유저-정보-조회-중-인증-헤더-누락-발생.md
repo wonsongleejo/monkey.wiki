@@ -17,5 +17,4 @@
 2. Feign 요청 시 Authorization + X-User- 헤더 수동 전달
     - Feign 요청할 때 AuthorizationContextHolder에서 토큰을 꺼내서 붙임
     - 추가로 HttpServletRequest에서 X-User-Id, X-User-Name, X-User-Role도 복사해서 함께 붙이도록 함
-3. ThreadLocal에 토큰이 없을 경우 요청에서 직접 Authorization 헤더를 읽어와서 안정성 확보
 <img src="https://github.com/user-attachments/assets/0eaab980-b915-4a6b-811d-1a7ad52ef908" width="700"/><br>
